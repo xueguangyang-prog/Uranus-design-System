@@ -1,0 +1,42 @@
+:root {
+  /* Icon render sizes */
+  --pads-icon-xs: 12px;
+  --pads-icon-sm: 16px;
+  --pads-icon-md: 20px;
+  --pads-icon-lg: 24px;
+  --pads-icon-xl: 32px;
+  --pads-icon-2xl: 48px;
+
+  /* Icon source geometry */
+  --pads-icon-source-size: 48px;
+  --pads-icon-source-stroke: 2px;
+  --pads-icon-safe-area: 4px;
+
+  /* Semantic icon colors — inherit PADS semantic color system */
+  --pads-icon-color-primary: var(--pads-color-text-primary);
+  --pads-icon-color-secondary: var(--pads-color-text-secondary);
+  --pads-icon-color-muted: var(--pads-color-text-muted);
+  --pads-icon-color-inverse: var(--pads-color-text-inverse);
+  --pads-icon-color-success: var(--pads-color-status-success);
+  --pads-icon-color-warning: var(--pads-color-status-warning);
+  --pads-icon-color-error: var(--pads-color-status-error);
+  --pads-icon-color-info: var(--pads-color-status-info);
+}
+
+/* Standard inline icon alignment */
+.pads-icon {
+  display: inline-block;
+  flex: 0 0 auto;
+  width: var(--pads-icon-lg);
+  height: var(--pads-icon-lg);
+  color: var(--pads-icon-color-primary);
+  vertical-align: middle;
+}
+
+/* Icon-only controls must define an accessible name and adequate hit area. */
+.pads-icon-button {
+  min-width: var(--pads-control-min-height);
+  min-height: var(--pads-control-min-height);
+  display: inline-grid;
+  place-items: center;
+}
