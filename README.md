@@ -21,7 +21,7 @@ A design system for a premium forged-wheel customization experience, combining a
 | Typography | V1.0 — initial type scale and roles |
 | Spacing and layout | V1.0 — initial spacing scale, grid, containers, and structural regions |
 | Shape, elevation and motion | V1.0 — radius hierarchy, elevation levels, interaction motion |
-| Iconography | Planned |
+| Iconography | V1.0 — icon geometry, sizing, semantic colors, and asset rules |
 | Core components | Planned |
 | Automotive components | Planned |
 
