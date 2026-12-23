@@ -1,7 +1,7 @@
 # PADS Button Controls
 
 **Version:** 1.0 proposal  
-**Status:** Initial core-control specification  
+**Status:** PADS button adapter specification — Carbon-backed implementation is the target  
 **Scope:** Button anatomy, variants, dimensions, interaction states, accessibility, and responsive behavior.
 
 ## 1. Design intent
@@ -105,13 +105,15 @@ Additional rules:
 - Confirm destructive actions when the consequence is significant or difficult to reverse.
 - Avoid ambiguous pairs such as “OK” and “Cancel”; use action-specific labels where possible.
 
-## 10. Implementation
+## 10. Carbon implementation policy
 
-1. Consume semantic color tokens from `tokens/colors.css`.
-2. Consume global radius, spacing, typography, and motion tokens; do not duplicate their values locally.
-3. Use the button-specific variables in `tokens/buttons.css`.
-4. Do not introduce one-off colors, shadows, or radii inside product implementations.
-5. Validate all variants and states in light and dark themes, at desktop and mobile widths.
+- Use the Carbon `Button` component from `@carbon/react` as the underlying implementation.
+- Map PADS variants to Carbon button kinds where semantics align; document any variant that requires a PADS adapter rather than inventing a parallel interaction implementation.
+- Preserve Carbon keyboard behavior, focus management, disabled semantics, and loading/busy behavior.
+- Apply PADS brand colors and typography through the Carbon theme bridge and narrowly scoped PADS adapter styles.
+- Keep `tokens/buttons.css` as a transitional visual reference for the existing static specimen. It is not the long-term source of component behavior.
+- Do not introduce one-off colors, shadows, or radii inside product implementations.
+- Validate all variants and states in light and dark themes, at desktop and mobile widths.
 
 ## 11. Review checklist
 
@@ -126,4 +128,4 @@ Additional rules:
 - [ ] No decorative metallic gradients or ornamental bevels are introduced.
 
 ---
-All values are initial PADS proposals and must be validated in component specimens before production adoption.
+All values are initial PADS proposals. The Carbon-backed implementation must be validated in component specimens before production adoption.
