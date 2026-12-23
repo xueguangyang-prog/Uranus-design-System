@@ -22,7 +22,7 @@ A design system for a premium forged-wheel customization experience, combining a
 | Spacing and layout | V1.0 — initial spacing scale, grid, containers, and structural regions |
 | Shape, elevation and motion | V1.0 — radius hierarchy, elevation levels, interaction motion |
 | Iconography | V1.0 — icon geometry, sizing, semantic colors, and asset rules |
-| Core components | Planned |
+| Core components | In progress — Buttons V1.0 initial specification and tokens |
 | Automotive components | Planned |
 
 ## Repository structure
