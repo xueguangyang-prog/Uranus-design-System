@@ -1,0 +1,112 @@
+/* PADS — Precision Automotive Design System
+ * Color tokens v1.0 proposal
+ * Components should prefer semantic tokens over raw palette values.
+ */
+
+:root {
+  color-scheme: light;
+
+  /* Brand palette */
+  --palette-navy-950: #061326;
+  --palette-navy-900: #07182f;
+  --palette-navy-800: #0d2745;
+  --palette-navy-700: #12395f;
+  --palette-navy-600: #174a78;
+  --palette-navy-500: #286a9f;
+
+  --palette-carbon-950: #0b0d10;
+  --palette-carbon-900: #111318;
+  --palette-graphite-800: #20262e;
+  --palette-graphite-700: #343b44;
+
+  --palette-silver-700: #7d8996;
+  --palette-silver-500: #aeb7c2;
+  --palette-silver-300: #d0d6dd;
+  --palette-silver-100: #e9edf1;
+
+  --palette-neutral-0: #ffffff;
+  --palette-neutral-50: #f7f8fa;
+  --palette-neutral-100: #f0f2f5;
+  --palette-neutral-200: #e1e5ea;
+  --palette-neutral-300: #c8cfd7;
+  --palette-neutral-500: #7b8794;
+  --palette-neutral-700: #424b56;
+  --palette-neutral-900: #171c22;
+
+  /* Functional palette */
+  --palette-success-700: #176b4a;
+  --palette-success-50: #eaf5ef;
+  --palette-warning-700: #94620d;
+  --palette-warning-50: #fff5df;
+  --palette-error-700: #b4232f;
+  --palette-error-50: #fdecee;
+  --palette-info-700: #205d91;
+  --palette-info-50: #eaf3fb;
+
+  /* Semantic tokens — light theme */
+  --color-page-background: var(--palette-neutral-0);
+  --color-surface-primary: var(--palette-neutral-0);
+  --color-surface-secondary: var(--palette-neutral-50);
+  --color-surface-tertiary: var(--palette-neutral-100);
+  --color-surface-inverse: var(--palette-carbon-900);
+
+  --color-text-primary: var(--palette-neutral-900);
+  --color-text-secondary: var(--palette-neutral-700);
+  --color-text-muted: var(--palette-neutral-500);
+  --color-text-inverse: var(--palette-neutral-0);
+
+  --color-border-subtle: var(--palette-neutral-200);
+  --color-border-default: var(--palette-neutral-300);
+  --color-border-strong: var(--palette-silver-700);
+
+  --color-action-primary: var(--palette-navy-900);
+  --color-action-primary-hover: var(--palette-navy-700);
+  --color-action-primary-active: var(--palette-navy-950);
+  --color-action-primary-text: var(--palette-neutral-0);
+  --color-link: var(--palette-navy-600);
+  --color-focus-ring: var(--palette-navy-500);
+
+  --color-status-success: var(--palette-success-700);
+  --color-status-success-surface: var(--palette-success-50);
+  --color-status-warning: var(--palette-warning-700);
+  --color-status-warning-surface: var(--palette-warning-50);
+  --color-status-error: var(--palette-error-700);
+  --color-status-error-surface: var(--palette-error-50);
+  --color-status-info: var(--palette-info-700);
+  --color-status-info-surface: var(--palette-info-50);
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  --color-page-background: var(--palette-carbon-950);
+  --color-surface-primary: var(--palette-carbon-900);
+  --color-surface-secondary: var(--palette-graphite-800);
+  --color-surface-tertiary: var(--palette-graphite-700);
+  --color-surface-inverse: var(--palette-neutral-0);
+
+  --color-text-primary: var(--palette-neutral-0);
+  --color-text-secondary: var(--palette-silver-300);
+  --color-text-muted: var(--palette-silver-500);
+  --color-text-inverse: var(--palette-neutral-900);
+
+  --color-border-subtle: var(--palette-graphite-800);
+  --color-border-default: var(--palette-graphite-700);
+  --color-border-strong: var(--palette-silver-700);
+
+  --color-action-primary: var(--palette-navy-500);
+  --color-action-primary-hover: #397fb4;
+  --color-action-primary-active: var(--palette-navy-600);
+  --color-action-primary-text: var(--palette-neutral-0);
+  --color-link: #78b7ea;
+  --color-focus-ring: #78b7ea;
+
+  --color-status-success: #73c99e;
+  --color-status-success-surface: #153b2b;
+  --color-status-warning: #edc36b;
+  --color-status-warning-surface: #463515;
+  --color-status-error: #f28b94;
+  --color-status-error-surface: #4b2026;
+  --color-status-info: #83b9e8;
+  --color-status-info-surface: #18344c;
+}
