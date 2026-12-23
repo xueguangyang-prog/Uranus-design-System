@@ -1,0 +1,81 @@
+:root {
+  /* 4px base spacing scale */
+  --pads-space-0: 0px;
+  --pads-space-1: 4px;
+  --pads-space-2: 8px;
+  --pads-space-3: 12px;
+  --pads-space-4: 16px;
+  --pads-space-5: 20px;
+  --pads-space-6: 24px;
+  --pads-space-8: 32px;
+  --pads-space-10: 40px;
+  --pads-space-12: 48px;
+  --pads-space-16: 64px;
+  --pads-space-20: 80px;
+  --pads-space-24: 96px;
+
+  /* Containers */
+  --pads-container-standard: 1280px;
+  --pads-container-wide: 1440px;
+  --pads-container-reading: 760px;
+
+  /* Structural regions */
+  --pads-header-height-desktop: 72px;
+  --pads-header-height-mobile: 64px;
+  --pads-sidebar-width-expanded: 280px;
+  --pads-sidebar-width-collapsed: 72px;
+
+  /* Component rhythm */
+  --pads-card-padding: var(--pads-space-6);
+  --pads-card-padding-compact: var(--pads-space-4);
+  --pads-card-gap: var(--pads-space-6);
+  --pads-control-min-height: 44px;
+}
+
+:root {
+  --pads-page-gutter: 64px;
+  --pads-grid-columns: 12;
+  --pads-grid-gutter: 24px;
+}
+
+@media (max-width: 1439px) {
+  :root {
+    --pads-page-gutter: 48px;
+  }
+}
+
+@media (max-width: 1023px) {
+  :root {
+    --pads-page-gutter: 32px;
+    --pads-grid-columns: 8;
+    --pads-grid-gutter: 24px;
+    --pads-card-gap: var(--pads-space-4);
+  }
+}
+
+@media (max-width: 599px) {
+  :root {
+    --pads-page-gutter: 20px;
+    --pads-grid-columns: 4;
+    --pads-grid-gutter: 16px;
+    --pads-card-padding: var(--pads-space-5);
+    --pads-card-gap: var(--pads-space-4);
+  }
+}
+
+/* A fluid, centered container that respects the active page gutter. */
+.pads-container {
+  width: min(
+    calc(100% - (2 * var(--pads-page-gutter))),
+    var(--pads-container-wide)
+  );
+  margin-inline: auto;
+}
+
+.pads-container--standard {
+  max-width: var(--pads-container-standard);
+}
+
+.pads-container--reading {
+  max-width: var(--pads-container-reading);
+}
