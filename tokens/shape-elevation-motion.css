@@ -1,0 +1,50 @@
+:root {
+  /* PADS radius scale — independently named tokens */
+  --pads-radius-none: 0px;
+  --pads-radius-xs: 2px;
+  --pads-radius-sm: 4px;
+  --pads-radius-md: 8px;
+  --pads-radius-lg: 12px;
+  --pads-radius-xl: 16px;
+  --pads-radius-2xl: 24px;
+  --pads-radius-3xl: 32px;
+  --pads-radius-full: 9999px;
+
+  /* Semantic shape roles */
+  --pads-radius-control-compact: var(--pads-radius-md);
+  --pads-radius-control: var(--pads-radius-lg);
+  --pads-radius-nested-media: var(--pads-radius-lg);
+  --pads-radius-secondary-panel: var(--pads-radius-xl);
+  --pads-radius-card: var(--pads-radius-2xl);
+  --pads-radius-dialog: var(--pads-radius-2xl);
+  --pads-radius-feature: var(--pads-radius-3xl);
+  --pads-radius-indicator: var(--pads-radius-full);
+
+  /* Elevation — restrained by default */
+  --pads-shadow-e0: none;
+  --pads-shadow-e1: 0 2px 8px rgb(0 0 0 / 0.12);
+  --pads-shadow-e2: 0 8px 24px rgb(0 0 0 / 0.18);
+  --pads-shadow-e3: 0 16px 48px rgb(0 0 0 / 0.24);
+
+  /* Motion */
+  --pads-motion-instant: 100ms;
+  --pads-motion-fast: 150ms;
+  --pads-motion-standard: 220ms;
+  --pads-motion-emphasis: 300ms;
+  --pads-motion-slow: 400ms;
+
+  --pads-ease-standard: cubic-bezier(0.2, 0, 0, 1);
+  --pads-ease-enter: cubic-bezier(0, 0, 0.2, 1);
+  --pads-ease-exit: cubic-bezier(0.4, 0, 1, 1);
+}
+
+/* Reduced motion: remove non-essential transitions. */
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --pads-motion-instant: 0ms;
+    --pads-motion-fast: 0ms;
+    --pads-motion-standard: 0ms;
+    --pads-motion-emphasis: 0ms;
+    --pads-motion-slow: 0ms;
+  }
+}
