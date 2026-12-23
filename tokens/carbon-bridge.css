@@ -1,0 +1,62 @@
+/* PADS → Carbon v11 semantic token bridge
+ * Load AFTER the Carbon theme styles.
+ * PADS remains the brand source of truth; Carbon owns component behavior.
+ * Validate token availability and contrast against the pinned Carbon version.
+ */
+
+:root {
+  /* Carbon global semantic theme tokens */
+  --cds-background: var(--color-page-background);
+  --cds-layer: var(--color-surface-primary);
+  --cds-layer-01: var(--color-surface-primary);
+  --cds-layer-02: var(--color-surface-secondary);
+  --cds-layer-03: var(--color-surface-tertiary);
+  --cds-field: var(--color-surface-secondary);
+
+  --cds-text-primary: var(--color-text-primary);
+  --cds-text-secondary: var(--color-text-secondary);
+  --cds-text-placeholder: var(--color-text-muted);
+  --cds-text-on-color: var(--color-text-inverse);
+
+  --cds-icon-primary: var(--color-text-primary);
+  --cds-icon-secondary: var(--color-text-secondary);
+
+  --cds-border-subtle: var(--color-border-subtle);
+  --cds-border-strong: var(--color-border-strong);
+
+  --cds-link-primary: var(--color-link);
+  --cds-link-primary-hover: var(--color-action-primary-hover);
+  --cds-interactive: var(--color-action-primary);
+  --cds-focus: var(--color-focus-ring);
+
+  --cds-button-primary: var(--color-action-primary);
+  --cds-button-primary-hover: var(--color-action-primary-hover);
+  --cds-button-primary-active: var(--color-action-primary-active);
+  --cds-button-primary-text: var(--color-action-primary-text);
+  --cds-button-secondary: var(--color-surface-inverse);
+  --cds-button-tertiary: var(--color-link);
+
+  --cds-support-success: var(--color-status-success);
+  --cds-support-warning: var(--color-status-warning);
+  --cds-support-error: var(--color-status-error);
+  --cds-support-info: var(--color-status-info);
+
+  --cds-font-family: var(--font-family-sans);
+}
+
+/* PADS dark mode is driven by the existing PADS theme attribute. */
+[data-theme="dark"] {
+  color-scheme: dark;
+}
+
+/* PADS typography roles remain authoritative for surrounding product content. */
+.pads-theme {
+  font-family: var(--font-family-sans);
+  color: var(--color-text-primary);
+  background: var(--color-page-background);
+}
+
+.pads-technical-data {
+  font-family: var(--font-family-mono);
+  font-variant-numeric: tabular-nums;
+}
