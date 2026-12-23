@@ -37,7 +37,7 @@ export default function App() {
   const [showFitment, setShowFitment] = useState(true);
 
   return (
-    <div className="pads-preview" data-theme={theme}>
+    <div className="pads-preview pads-theme" data-theme={theme}>
       <header className="pads-header">
         <div className="pads-brand">
           <div className="pads-brand-mark" aria-hidden="true" />
@@ -46,7 +46,7 @@ export default function App() {
             <p className="pads-brand-subtitle">Precision Automotive Design System</p>
           </div>
         </div>
-        <Button kind="tertiary" size="sm" onClick={() => setTheme(theme === 'light' ? 'dark' : 'light')}>
+        <Button kind="tertiary" size="sm" className="pads-theme-toggle" onClick={() => setTheme(theme === 'light' ? 'dark' : 'light')}>
           Switch to {theme === 'light' ? 'dark' : 'light'} theme
         </Button>
       </header>
