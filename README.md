@@ -33,7 +33,7 @@ See [Carbon integration architecture](foundations/carbon-integration.md) and [PA
 | Spacing and layout | V1.0 — spacing, grid, containers, structural regions |
 | Shape, elevation and motion | V1.0 — radius hierarchy, elevation, interaction motion |
 | Iconography | V1.0 — geometry, sizing, semantic colors, asset rules |
-| Carbon integration | Architecture adopted — token bridge added; runtime integration pending |
+| Carbon integration | Architecture adopted — Carbon v11 React preview scaffold and token bridge added; build/deployment validation pending |
 | General-purpose controls | Carbon-backed — component specimens and adapters pending |
 | Automotive components | Planned — PADS-owned |
 
@@ -51,6 +51,14 @@ foundations/
   carbon-integration.md
 components/
   buttons.md
+src/
+  App.jsx
+  main.jsx
+  carbon.scss
+  pads-theme.css
+index.html
+package.json
+vite.config.js
 tokens/
   colors.css
   typography.css
@@ -77,4 +85,4 @@ This repository contains the design system only. Product pages and application-s
 
 ## Versioning
 
-The current PADS foundation is an initial **V1.0 proposal**. The Carbon integration architecture is adopted, but the React runtime and live Carbon-backed component preview are not yet complete. Values and adapters must be validated against real component specimens before production adoption.
+The current PADS foundation is an initial **V1.0 proposal**. The Carbon integration architecture and React specimen source are in place. The production build and live Cloudflare preview deployment still require validation. Values and adapters must be validated against real component specimens before production adoption.
