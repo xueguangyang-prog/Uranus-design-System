@@ -13,14 +13,14 @@
   --pads-icon-safe-area: 4px;
 
   /* Semantic icon colors — inherit PADS semantic color system */
-  --pads-icon-color-primary: var(--pads-color-text-primary);
-  --pads-icon-color-secondary: var(--pads-color-text-secondary);
-  --pads-icon-color-muted: var(--pads-color-text-muted);
-  --pads-icon-color-inverse: var(--pads-color-text-inverse);
-  --pads-icon-color-success: var(--pads-color-status-success);
-  --pads-icon-color-warning: var(--pads-color-status-warning);
-  --pads-icon-color-error: var(--pads-color-status-error);
-  --pads-icon-color-info: var(--pads-color-status-info);
+  --pads-icon-color-primary: var(--color-text-primary);
+  --pads-icon-color-secondary: var(--color-text-secondary);
+  --pads-icon-color-muted: var(--color-text-muted);
+  --pads-icon-color-inverse: var(--color-text-inverse);
+  --pads-icon-color-success: var(--color-status-success);
+  --pads-icon-color-warning: var(--color-status-warning);
+  --pads-icon-color-error: var(--color-status-error);
+  --pads-icon-color-info: var(--color-status-info);
 }
 
 /* Standard inline icon alignment */
