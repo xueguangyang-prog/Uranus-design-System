@@ -12,18 +12,30 @@ A design system for a premium forged-wheel customization experience, combining a
 - **Product principles:** precision, legibility, material honesty, fitment confidence, and consistency.
 - **Default product language:** English.
 
+## Architecture decision
+
+**IBM Carbon is the general-purpose component foundation. PADS is the brand and automotive experience layer.**
+
+- Carbon provides mature, accessible general-purpose controls and interaction behavior.
+- PADS owns brand identity, semantic tokens, visual direction, approved component adapters, and automotive-specific components.
+- Product pages remain outside this repository.
+- Target Carbon generation: v11, using `@carbon/react` for React consumers. Do not start new work on deprecated Carbon v10 packages.
+
+See [Carbon integration architecture](foundations/carbon-integration.md) and [PADS-to-Carbon token bridge](tokens/carbon-bridge.css).
+
 ## Foundation status
 
 | Foundation | Status |
 |---|---|
 | Brand identity | V1.0 — initial specification |
-| Color system | V1.0 — initial palette and semantic roles |
-| Typography | V1.0 — initial type scale and roles |
-| Spacing and layout | V1.0 — initial spacing scale, grid, containers, and structural regions |
-| Shape, elevation and motion | V1.0 — radius hierarchy, elevation levels, interaction motion |
-| Iconography | V1.0 — icon geometry, sizing, semantic colors, and asset rules |
-| Core components | In progress — Buttons V1.0 initial specification and tokens |
-| Automotive components | Planned |
+| PADS color system | V1.0 — semantic palette and light/dark roles |
+| Typography | V1.0 — Inter and IBM Plex Mono roles |
+| Spacing and layout | V1.0 — spacing, grid, containers, structural regions |
+| Shape, elevation and motion | V1.0 — radius hierarchy, elevation, interaction motion |
+| Iconography | V1.0 — geometry, sizing, semantic colors, asset rules |
+| Carbon integration | Architecture adopted — token bridge added; runtime integration pending |
+| General-purpose controls | Carbon-backed — component specimens and adapters pending |
+| Automotive components | Planned — PADS-owned |
 
 ## Repository structure
 
@@ -34,20 +46,30 @@ foundations/
   colors.md
   typography.md
   spacing-layout.md
+  shape-elevation-motion.md
+  iconography.md
+  carbon-integration.md
+components/
+  buttons.md
 tokens/
   colors.css
   typography.css
   spacing-layout.css
+  shape-elevation-motion.css
+  iconography.css
+  buttons.css
+  carbon-bridge.css
 ```
 
 ## Governance
 
-1. Use design tokens instead of hard-coded visual values in product UI.
-2. Components must consume semantic tokens, not invent their own palette or spacing scale.
-3. Preserve accessible contrast, visible focus states, and usable touch targets.
-4. Validate automotive fitment data independently from its visual presentation.
-5. Update documentation and tokens together when a foundation changes.
-6. Treat documented values as proposals until validated against real content and component prototypes.
+1. Use PADS semantic tokens instead of hard-coded visual values in product UI.
+2. Carbon is the default for general-purpose controls; do not rebuild an existing Carbon primitive without a documented gap.
+3. PADS adapters may set brand defaults and stable domain APIs, but should preserve Carbon accessibility and interaction behavior.
+4. PADS owns automotive-specific components and fitment presentation; verify fitment data independently from its visual presentation.
+5. Keep brand tokens independent of Carbon internals so the brand system remains portable.
+6. Document and validate contrast, focus states, touch targets, responsive behavior, and reduced motion.
+7. Update documentation and tokens together when a foundation changes.
 
 ## Scope
 
@@ -55,4 +77,4 @@ This repository contains the design system only. Product pages and application-s
 
 ## Versioning
 
-The current foundation is an initial **V1.0 proposal**. Values may be refined after contrast checks, responsive layout validation, component prototyping, and review across real product photography.
+The current PADS foundation is an initial **V1.0 proposal**. The Carbon integration architecture is adopted, but the React runtime and live Carbon-backed component preview are not yet complete. Values and adapters must be validated against real component specimens before production adoption.
