@@ -18,7 +18,7 @@ A design system for a premium forged-wheel customization experience, combining a
 |---|---|
 | Brand identity | V1.0 — initial specification |
 | Color system | V1.0 — initial palette and semantic roles |
-| Typography | Planned |
+| Typography | V1.0 — initial type scale and roles |
 | Spacing and layout | Planned |
 | Shape, elevation and motion | Planned |
 | Iconography | Planned |
