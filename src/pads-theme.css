@@ -189,3 +189,11 @@ body {
     width: min(100% - 2rem, 1440px);
   }
 }
+
+.pads-header .pads-theme-toggle {
+  color: #fff;
+}
+
+.pads-header .pads-theme-toggle:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
