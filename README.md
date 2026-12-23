@@ -19,7 +19,7 @@ A design system for a premium forged-wheel customization experience, combining a
 | Brand identity | V1.0 — initial specification |
 | Color system | V1.0 — initial palette and semantic roles |
 | Typography | V1.0 — initial type scale and roles |
-| Spacing and layout | Planned |
+| Spacing and layout | V1.0 — initial spacing scale, grid, containers, and structural regions |
 | Shape, elevation and motion | Planned |
 | Iconography | Planned |
 | Core components | Planned |
@@ -32,22 +32,27 @@ brand/
   brand-identity.md
 foundations/
   colors.md
+  typography.md
+  spacing-layout.md
 tokens/
   colors.css
+  typography.css
+  spacing-layout.css
 ```
 
 ## Governance
 
 1. Use design tokens instead of hard-coded visual values in product UI.
-2. Components must consume semantic tokens, not invent their own palette.
-3. Preserve accessible contrast and visible focus states.
+2. Components must consume semantic tokens, not invent their own palette or spacing scale.
+3. Preserve accessible contrast, visible focus states, and usable touch targets.
 4. Validate automotive fitment data independently from its visual presentation.
 5. Update documentation and tokens together when a foundation changes.
+6. Treat documented values as proposals until validated against real content and component prototypes.
 
 ## Scope
 
-This repository contains the design system only. Product pages and application-specific page implementation belong in the consuming product repository.
+This repository contains the design system only. Product pages and application-specific page implementation belong in the consuming product repository. Do not add product pages to this repository as part of foundation work.
 
 ## Versioning
 
-The current foundation is an initial **V1.0 proposal**. Values may be refined after contrast checks, component prototyping, and review across real product photography.
+The current foundation is an initial **V1.0 proposal**. Values may be refined after contrast checks, responsive layout validation, component prototyping, and review across real product photography.
