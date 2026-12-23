@@ -1,0 +1,32 @@
+name: PADS Carbon preview build
+on:
+  push:
+    branches:
+      - foundation/brand-color-system
+    paths:
+      - "package.json"
+      - "index.html"
+      - "vite.config.js"
+      - "src/**"
+      - "tokens/**"
+      - ".github/workflows/pads-preview-build.yml"
+permissions:
+  contents: read
+actions: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm install
+      - run: npm run build
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pads-carbon-preview-dist
+          path: dist/
+          if-no-files-found: error
+          retention-days: 3
