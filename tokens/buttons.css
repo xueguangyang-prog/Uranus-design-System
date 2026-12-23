@@ -1,0 +1,158 @@
+/* PADS — Precision Automotive Design System
+ * Button component tokens v1.0 proposal
+ * Depends on colors, typography, spacing, and shape foundation tokens.
+ */
+
+:root {
+  /* Geometry */
+  --pads-button-height-sm: 36px;
+  --pads-button-height-md: 44px;
+  --pads-button-height-lg: 52px;
+  --pads-button-padding-inline-sm: 12px;
+  --pads-button-padding-inline-md: 16px;
+  --pads-button-padding-inline-lg: 20px;
+  --pads-button-gap: var(--pads-space-2);
+  --pads-button-radius: var(--pads-radius-control);
+  --pads-button-radius-compact: var(--pads-radius-control-compact);
+  --pads-button-min-touch-target: 44px;
+
+  /* Typography */
+  --pads-button-font-size-sm: var(--font-size-body-sm);
+  --pads-button-font-size-md: var(--font-size-body-sm);
+  --pads-button-font-size-lg: var(--font-size-body-md);
+  --pads-button-font-weight: var(--font-weight-semibold);
+  --pads-button-line-height: 1.2;
+
+  /* Primary */
+  --pads-button-primary-bg: var(--color-action-primary);
+  --pads-button-primary-bg-hover: var(--color-action-primary-hover);
+  --pads-button-primary-bg-active: var(--color-action-primary-active);
+  --pads-button-primary-fg: var(--color-action-primary-text);
+
+  /* Secondary */
+  --pads-button-secondary-bg: transparent;
+  --pads-button-secondary-bg-hover: var(--color-surface-secondary);
+  --pads-button-secondary-bg-active: var(--color-surface-tertiary);
+  --pads-button-secondary-fg: var(--color-text-primary);
+  --pads-button-secondary-border: var(--color-border-default);
+
+  /* Tertiary */
+  --pads-button-tertiary-bg-hover: var(--color-surface-secondary);
+  --pads-button-tertiary-fg: var(--color-link);
+
+  /* Destructive */
+  --pads-button-destructive-bg: var(--color-status-error);
+  --pads-button-destructive-fg: var(--color-text-inverse);
+
+  /* Inverse */
+  --pads-button-inverse-bg: var(--color-surface-inverse);
+  --pads-button-inverse-fg: var(--color-text-inverse);
+
+  /* Focus and motion */
+  --pads-button-focus-width: 2px;
+  --pads-button-focus-offset: 2px;
+  --pads-button-transition-duration: var(--pads-motion-fast);
+  --pads-button-transition-easing: var(--pads-ease-standard);
+
+  /* Disabled */
+  --pads-button-disabled-opacity: 0.48;
+}
+
+/* Reference implementation class hooks; component code belongs in the product layer. */
+.pads-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--pads-button-gap);
+  min-height: var(--pads-button-height-md);
+  padding-inline: var(--pads-button-padding-inline-md);
+  border-radius: var(--pads-button-radius);
+  border: 1px solid transparent;
+  font-family: var(--font-family-sans);
+  font-size: var(--pads-button-font-size-md);
+  font-weight: var(--pads-button-font-weight);
+  line-height: var(--pads-button-line-height);
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  transition:
+    background-color var(--pads-button-transition-duration) var(--pads-button-transition-easing),
+    border-color var(--pads-button-transition-duration) var(--pads-button-transition-easing),
+    color var(--pads-button-transition-duration) var(--pads-button-transition-easing);
+}
+
+.pads-button:focus-visible {
+  outline: var(--pads-button-focus-width) solid var(--color-focus-ring);
+  outline-offset: var(--pads-button-focus-offset);
+}
+
+.pads-button:disabled,
+.pads-button[aria-disabled="true"] {
+  opacity: var(--pads-button-disabled-opacity);
+  cursor: not-allowed;
+}
+
+.pads-button--primary {
+  color: var(--pads-button-primary-fg);
+  background: var(--pads-button-primary-bg);
+}
+
+.pads-button--primary:hover:not(:disabled) {
+  background: var(--pads-button-primary-bg-hover);
+}
+
+.pads-button--primary:active:not(:disabled) {
+  background: var(--pads-button-primary-bg-active);
+}
+
+.pads-button--secondary {
+  color: var(--pads-button-secondary-fg);
+  background: var(--pads-button-secondary-bg);
+  border-color: var(--pads-button-secondary-border);
+}
+
+.pads-button--secondary:hover:not(:disabled) {
+  background: var(--pads-button-secondary-bg-hover);
+}
+
+.pads-button--secondary:active:not(:disabled) {
+  background: var(--pads-button-secondary-bg-active);
+}
+
+.pads-button--tertiary {
+  color: var(--pads-button-tertiary-fg);
+  background: transparent;
+}
+
+.pads-button--tertiary:hover:not(:disabled) {
+  background: var(--pads-button-tertiary-bg-hover);
+}
+
+.pads-button--destructive {
+  color: var(--pads-button-destructive-fg);
+  background: var(--pads-button-destructive-bg);
+}
+
+.pads-button--inverse {
+  color: var(--pads-button-inverse-fg);
+  background: var(--pads-button-inverse-bg);
+}
+
+.pads-button--sm {
+  min-height: var(--pads-button-height-sm);
+  padding-inline: var(--pads-button-padding-inline-sm);
+  border-radius: var(--pads-button-radius-compact);
+  font-size: var(--pads-button-font-size-sm);
+}
+
+.pads-button--lg {
+  min-height: var(--pads-button-height-lg);
+  padding-inline: var(--pads-button-padding-inline-lg);
+  font-size: var(--pads-button-font-size-lg);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pads-button {
+    transition: none;
+  }
+}
