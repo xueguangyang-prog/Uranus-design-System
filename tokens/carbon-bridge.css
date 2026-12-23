@@ -60,3 +60,43 @@
   font-family: var(--font-family-mono);
   font-variant-numeric: tabular-nums;
 }
+
+/* Rebind Carbon semantic variables on the themed subtree so dark-mode
+   PADS values resolve locally instead of inheriting precomputed light values. */
+[data-theme="dark"] {
+  --cds-background: var(--color-page-background);
+  --cds-layer: var(--color-surface-primary);
+  --cds-layer-01: var(--color-surface-primary);
+  --cds-layer-02: var(--color-surface-secondary);
+  --cds-layer-03: var(--color-surface-tertiary);
+  --cds-field: var(--color-surface-secondary);
+
+  --cds-text-primary: var(--color-text-primary);
+  --cds-text-secondary: var(--color-text-secondary);
+  --cds-text-placeholder: var(--color-text-muted);
+  --cds-text-on-color: var(--color-text-inverse);
+
+  --cds-icon-primary: var(--color-text-primary);
+  --cds-icon-secondary: var(--color-text-secondary);
+
+  --cds-border-subtle: var(--color-border-subtle);
+  --cds-border-strong: var(--color-border-strong);
+
+  --cds-link-primary: var(--color-link);
+  --cds-link-primary-hover: var(--color-action-primary-hover);
+  --cds-interactive: var(--color-action-primary);
+  --cds-focus: var(--color-focus-ring);
+
+  --cds-button-primary: var(--color-action-primary);
+  --cds-button-primary-hover: var(--color-action-primary-hover);
+  --cds-button-primary-active: var(--color-action-primary-active);
+  --cds-button-primary-text: var(--color-action-primary-text);
+  --cds-button-secondary: var(--color-surface-inverse);
+  --cds-button-tertiary: var(--color-link);
+
+  --cds-support-success: var(--color-status-success);
+  --cds-support-warning: var(--color-status-warning);
+  --cds-support-error: var(--color-status-error);
+  --cds-support-info: var(--color-status-info);
+  --cds-font-family: var(--font-family-sans);
+}
